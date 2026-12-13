@@ -11,7 +11,9 @@ TV controls have not been verified.
 
 3. Open the Shenori repository, install **Shenori**, and select it as a provider.
 
-Version 2 prefers plain Dailymotion when available. Fixed Dailymotion resolutions appear only if the plain stream is missing. After updating, close the player and reopen the episode to request fresh links.
+Shenori prefers plain Dailymotion when available. Fixed Dailymotion resolutions appear only if the plain stream is missing. After updating, close the player and reopen the episode to request fresh links.
+
+If playback fails with 2004, look for a Dailymotion HTTP status message. In Extensions, open the Shenori settings gear, select **Show all sources**, then close and reopen the episode. Cloudstream may prioritize a fixed resolution in this mode. Select **Prefer plain Dailymotion** to restore the default. Sign-in is under **Account**.
 
 Refresh extensions to check for updates. For manual installation, download
 [Shenori.cs3](https://github.com/bass32008-bot/Shenori-Releases/releases/latest/download/Shenori.cs3)
