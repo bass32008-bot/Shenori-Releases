@@ -43,3 +43,10 @@ Open an anime and look for Cloudstream’s recommendations button on your phone 
 the recommendations list on TV. Select a poster to open that title. Shenori uses
 related titles from the site and matches themes in the catalog. Cloudstream hides
 the section when no matches are available.
+
+## VIP keyboard on Android
+
+Open Extensions → Shenori settings → Account and use the site's login form.
+Tap the email or password field. If the on-screen keyboard stays hidden, tap
+**Keyboard** at the bottom of the account window after selecting the field.
+The button requests Android's keyboard. It does not read or submit credentials.
