@@ -36,3 +36,10 @@ Select Shenori on Home and open **2D Anime & Similar**. The row uses site catego
 when available and includes likely matches by title, such as cultivation, sect and
 system stories. Some results may use other animation styles. **Latest Releases**
 loads extra results up front when available. Select **View All** to continue.
+
+## Similar shows
+
+Open an anime and look for Cloudstream’s recommendations button on your phone or
+the recommendations list on TV. Select a poster to open that title. Shenori uses
+related titles from the site and matches themes in the catalog. Cloudstream hides
+the section when no matches are available.
