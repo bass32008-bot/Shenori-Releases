@@ -1,0 +1,8 @@
+{
+  "name": "Shenori",
+  "description": "Experimental Android anime provider",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://github.com/bass32008-bot/Shenori-Releases/releases/latest/download/plugins.json"
+  ]
+}

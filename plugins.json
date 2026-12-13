@@ -1,0 +1,20 @@
+[
+  {
+    "url": "https://github.com/bass32008-bot/Shenori-Releases/releases/download/v1/Shenori.cs3",
+    "status": 3,
+    "version": 1,
+    "apiVersion": 1,
+    "name": "Shenori",
+    "internalName": "Shenori",
+    "authors": [
+      "bass32008-bot"
+    ],
+    "description": "Experimental Shenori provider for authorized viewers",
+    "repositoryUrl": "https://github.com/bass32008-bot/Shenori-Releases",
+    "tvTypes": [
+      "Anime"
+    ],
+    "language": "en",
+    "fileSize": 71779
+  }
+]
