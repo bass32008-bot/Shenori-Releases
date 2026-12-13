@@ -29,3 +29,10 @@ Version 4 replaces an unfinished request when the same episode is opened again.
 Complete any sponsor step and select Continue within 60 seconds. If the window
 times out, open the episode again. Reloading cannot guarantee that the video
 server will accept a stream or clear a cached link held by the player.
+
+## Browsing on TV
+
+Select Shenori on Home and open **2D Anime & Similar**. The row uses site categories
+when available and includes likely matches by title, such as cultivation, sect and
+system stories. Some results may use other animation styles. **Latest Releases**
+loads extra results up front when available. Select **View All** to continue.
