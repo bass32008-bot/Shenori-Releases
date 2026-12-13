@@ -50,3 +50,14 @@ Open Extensions → Shenori settings → Account and use the site's login form.
 Tap the email or password field. If the on-screen keyboard stays hidden, tap
 **Keyboard** at the bottom of the account window after selecting the field.
 The button requests Android's keyboard. It does not read or submit credentials.
+
+## Signed-in playback
+
+If direct extraction returns no links, v8 opens the episode in the site window.
+Start the player, complete any site prompts and select Continue. If needed, choose
+a different server before trying Continue again. Browser-only video may still
+be incompatible with Cloudstream. The window closes after 60 seconds.
+
+On Android phones look for the list icon beside Search on a title's details
+page. On TV scroll to the recommendations list. Cloudstream hides these controls
+if no related titles were found. The 2D Anime & Similar home row is separate.
