@@ -21,3 +21,11 @@ if your Cloudstream version supports local plugins.
 
 Only access content you have permission to view. Complete any required sponsor or
 account steps on the site. Never paste credentials or session cookies into repository URLs.
+
+## Reloading an episode
+
+Cloudstream can start a background request as soon as you choose Reload links.
+Version 4 replaces an unfinished request when the same episode is opened again.
+Complete any sponsor step and select Continue within 60 seconds. If the window
+times out, open the episode again. Reloading cannot guarantee that the video
+server will accept a stream or clear a cached link held by the player.
